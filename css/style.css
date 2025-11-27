@@ -20,14 +20,14 @@ main {
   position: relative;
 }
 
-.pokedex {
+.pokedexx {
   width: 100%;
-  max-width: 425px;
+  max-width: 1500px;
 }
 
 .pokemon__image {
   position: absolute;
-  bottom: 55%;
+  bottom: 67.5%;
   left: 50%;
   transform: translate(-63%, 20%);
   height: 18%;
@@ -35,23 +35,26 @@ main {
 
 .pokemon__data {
   position: absolute;
-  font-weight: 600;
-  color: #aaa;
-  top: 54.5%;
-  right: 27%;
+  font-weight: 00;
+  color: #070201;
+  background-color: #fafcfd;
+  top: 55.5%;
+  right: 38%;
   font-size: clamp(8px, 5vw, 25px);
+  background-color: #95a5b4;
+  box-shadow: -2px 3px 0 #222, -4px 6px 0 #000;
 }
 
 .pokemon__name {
-  color: #3a444d;
+  color: #0a0403;
   text-transform: capitalize;
 }
 
 .form {
   position: absolute;
-  width: 65%;
-  top: 65%;
-  left: 13.5%;
+  width: 38%;
+  top: 72%;
+  left: 28.2%;
 }
 
 .input__search {
@@ -63,29 +66,39 @@ main {
   font-weight: 600;
   color: #3a444d;
   font-size: clamp(8px, 5vw, 1rem);
-  box-shadow: -3px 4px 0 #888, -5px 7px 0 #333
+
 }
 
 .buttons {
   position: absolute;
-  bottom: 10%;
-  left: 50%;
-  width: 65%;
+  bottom: 32.5%;
+  left: 93%;
+  width: 39%;
   transform: translate(-57%, 0);
   display: flex;
-  gap: 20px;
+  gap: 15px;
+}
+
+.buttons1 {
+  position: absolute;
+  bottom: 31%;
+  left: 32.3%;
+  width: 41%;
+  transform: translate(-55%, 0);
+  display: flex;
+  gap: 10px;
 }
 
 .button {
-  width: 50%;
+  width: 15%;
   padding: 4%;
-  border: 2px solid #000;
-  border-radius: 5px;
-  font-size: clamp(8px, 5vw, 1rem);
+  border: 3px;
+  /* font-size: clamp(8px, 5vw, 1rem); */
+  font-size: 20px;
   font-weight: 600;
-  color: white;
-  background-color: #444;
-  box-shadow: -2px 3px 0 #222, -4px 6px 0 #000;
+  color: black;
+  background-color: rgba(100, 80, 100, 0.1);
+  /* box-shadow: -2px 3px 0 #c75ed1, -4px 6px 0 #000; */
 }
 
 .button:active {
