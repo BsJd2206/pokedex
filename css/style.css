@@ -2,6 +2,7 @@
 
 /* Cores em tom pastel */
 :root {
+  color-scheme: only light;
   --rosa: #ffd6e8;
   --lilas: #e6d9ff;
   --azul: #d6efff;
