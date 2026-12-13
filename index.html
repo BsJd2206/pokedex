@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -16,35 +16,27 @@
 <body>
   
   <main>
-    <img src="#" alt="pokemon" class="pokemon__image">
-
-    <h1 class="pokemon__data">
-      <span class="pokemon__number"></span> -
-      <span class="pokemon__name"></span>
-    </h1>
-
-    <form class="form">
-      <input
-        type="search"
-        class="input__search"
-        placeholder="Name or Number"
-        required
-      />
-    </form>
-
-    <div class="buttons">
-      <button class="button btn-prev">Y</button>
-      <button class="button btn-next">A</button>
+    <div class="tela-cima">
+      <img src="#" alt="pokemon" class="pokemon__image">
     </div>
 
-    
-    <div class="buttons1">
-      <button class="button btn-prev">&lt</button>
-      <button class="button btn-next">&gt</button>
-    </div>
-    
+    <div class="tela-baixo">
+      <h1 class="pokemon__data">
+        <span class="pokemon__number"></span> -
+        <span class="pokemon__name"></span>
+      </h1>
 
-    <img src="./images/pokedexx.png" alt="pokedexx" class="pokedexx">
+      <form class="form">
+        <input type="search" class="input__search" aria-label="Nome ou número" placeholder="Buscar" required />
+      </form>
+    </div>
+
+    <button class="button btn-prev botao-y" aria-label="Anterior">Y</button>
+    <button class="button btn-next botao-a" aria-label="Próximo">A</button>
+    <button class="button btn-prev seta-esq" aria-label="Anterior">&lt;</button>
+    <button class="button btn-next seta-dir" aria-label="Próximo">&gt;</button>
+
+    <img src="./images/ds.png" alt="pokedexx" class="pokedexx">
   </main>
 
 </body>
